@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 9</title>
+</head>
+
+<body>
+
+
+    <script>
+        let amount = +prompt("Enter your shopping amount:");
+
+        if (amount > 100) {
+
+            let membership = prompt("Are you a premium member? (yes/no)");
+
+            if (membership === "yes") {
+
+                let discount = amount * 0.15;
+                let finalAmount = amount - discount;
+
+                alert("You got 15% discount!");
+                alert("Discount amount: " + discount);
+                alert("Final amount: " + finalAmount);
+
+            } else {
+
+                let discount = amount * 0.10;
+                let finalAmount = amount - discount;
+
+                alert("You got 10% discount!");
+                alert("Discount amount: " + discount);
+                alert("Final amount: " + finalAmount);
+
+            }
+
+        } else {
+
+            alert("No discount");
+            alert("Your total amount is: " + amount);
+
+        }
+    </script>
+</body>
+
+</html>

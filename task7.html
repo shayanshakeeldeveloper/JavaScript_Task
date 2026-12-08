@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7</title>
+</head>
+
+<body>
+
+
+    <script>
+        let age = +prompt("Enter your age:");
+
+        if (age >= 18) {
+
+            let license = prompt("Do you have a driving license? (yes/no)");
+
+            if (license === "yes") {
+                alert("You can rent a car");
+            }
+            else {
+                alert("You cannot rent a car without a driving license");
+            }
+
+        }
+        else {
+
+            let permission = prompt("Do you have parental permission? (yes/no)");
+
+            if (permission === "yes") {
+                alert("You can rent a car with parental permission");
+            }
+            else {
+                alert("You cannot rent a car");
+            }
+
+        }
+    </script>
+</body>
+
+</html>

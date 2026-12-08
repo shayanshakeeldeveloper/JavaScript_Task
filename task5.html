@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
+</head>
+
+<body>
+
+
+
+    <script>
+        let lateDays = +prompt("How many days is the book late?");
+
+        let fine = lateDays * 100;
+
+        if (lateDays > 7) {
+
+            let isPremium = prompt("Are you a premium member? (yes/no)");
+
+            if (isPremium === "yes") {
+
+                fine = fine * 0.5;
+
+                alert("You are a premium member!");
+                alert("Your fine after 50% discount is Rs. " + fine);
+
+            } else {
+
+                alert("You are not a premium member.");
+                alert("Your total fine is Rs. " + fine);
+
+            }
+
+        } else {
+
+            alert("No fine");
+
+        }
+    </script>
+</body>
+
+</html>

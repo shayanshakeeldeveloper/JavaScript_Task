@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+</head>
+<body>
+    
+
+    <script>
+
+        let stream = prompt("Enter your stream (Science/Arts):").toLowerCase();
+
+        let marks = prompt("Enter your marks:");
+
+        if (marks >= 90) {
+            alert("Grade: A+");
+        } else if (marks >= 75 && marks <= 89) {
+            if (stream.toLowerCase() === "science") {
+                alert("Grade: A");
+            } else if (stream.toLowerCase() === "arts") {
+                alert("Grade: B");
+            } else {
+                alert("Invalid stream entered.");
+            }
+        } else if (marks >= 50 && marks <= 74) {
+            alert("Grade: C");
+        } else {
+            alert("Fail");
+
+        }
+    </script>
+</body>
+</html>

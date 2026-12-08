@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 10</title>
+</head>
+
+<body>
+
+
+
+    <script>
+
+        let amount = +prompt("Enter your shopping amount:");
+
+        if (amount > 50) {
+
+            let isFirstTime = prompt("Are you a first-time customer? (yes/no)");
+
+            if (isFirstTime === "yes") {
+
+                let discount = amount * 0.10;
+                let finalAmount = amount - discount;
+
+                alert("Congratulations! You got 10% discount.");
+                alert("Discount amount: " + discount);
+                alert("Final amount: " + finalAmount);
+
+            } else {
+
+                alert("Your total amount is: " + amount);
+                alert("No discount for returning customers.");
+            }
+            
+        } else {
+
+            alert("No discount");
+            alert("Your total amount is: " + amount);
+
+        }
+    </script>
+</body>
+
+</html>

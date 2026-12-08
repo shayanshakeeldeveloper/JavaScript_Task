@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6</title>
+</head>
+
+<body>
+
+
+    <script>
+        let choice = prompt(
+            "Main Menu:\n1. Order food\n2. View account\n3. Exit\n\nEnter your choice:"
+        ).toLowerCase();
+        if (choice == 1 || choice.toLowerCase() == "order food") {
+            let food = prompt(
+                "Order Food:\n1. Pizza\n2. Burger\n\nEnter your choice:"
+            ).toLowerCase();
+
+            if (food == 1 || food.toLowerCase() == "pizza") {
+                alert("You selected Pizza");
+            }
+            else if (food == 2 || food.toLowerCase() == "burger") {
+                alert("You selected Burger");
+            }
+            else {
+                alert("Invalid food option");
+            }
+        }
+        else if (choice == 2 || choice.toLowerCase() == "view account") {
+            let account = prompt(
+                "View Account:\n1. View balance\n2. View transactions\n\nEnter your choice:"
+            ).toLowerCase();
+
+            if (account == 1 || account.toLowerCase() == "view balance") {
+                alert("Your balance is being displayed");
+            }
+            else if (account == 2 || account.toLowerCase() == "view transactions") {
+                alert("Your transactions are being displayed");
+            }
+            else {
+                alert("Invalid account option");
+            }
+        }
+        else if (choice == 3 || choice.toLowerCase() == "exit") {
+            alert("Exiting the program. Goodbye!");
+        }
+
+        else {
+            alert("Invalid menu option");
+        }
+    </script>
+</body>
+
+</html>
